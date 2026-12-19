@@ -124,4 +124,4 @@ st.pyplot(fig)
 
 # 10. Thông tin người tạo ứng dụng ở cuối trang
 st.markdown("---")
-st.caption("Người tạo ứng dụng: [Điền họ tên của bạn] | MSSV: [Điền MSSV của bạn]")
+st.caption("Người tạo ứng dụng: HOÀNG XUÂN NHI | MSSV: 049308010200")
